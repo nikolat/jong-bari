@@ -1,0 +1,11 @@
+//meta info
+type,ghost
+name,雀々BARIBARI
+uuid,e7ODKIq1GHrMCNp6dsF4Zw==
+sakura.name,雀卓
+kero.name,none
+craftman,Don
+craftmanurl,https://nikolat.github.io/
+homeurl,https://raw.githubusercontent.com/nikolat/jong-bari/main/
+languages,Japanese
+tags,all-ages,mahjong

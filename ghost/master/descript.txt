@@ -10,3 +10,5 @@ homeurl,https://raw.githubusercontent.com/nikolat/jong-bari/main/
 icon,icon.ico
 don't need onmousemove,1
 readme.charset,UTF-8
+metainfo,https://raw.githubusercontent.com/nikolat/jong-bari/main/.ukagaka/
+githubrepo,https://github.com/nikolat/jong-bari
