@@ -1,8 +1,9 @@
 charset,UTF-8
+file,.ukagaka/descript.txtd9fdb96f26a9de8942e9b06c9b232988size=266date=2012-12-21T00:00:00
 file,delete.txt336b1f363e9c707d7f2fe9eb78942856size=96date=2012-12-21T00:00:00
 file,ghost/master/CharameL.txt1ef3c5882e75070f972fa6048c5d2438size=233date=2012-12-21T00:00:00
 file,ghost/master/akari.dll604e9d9fa66b8ad367d22ccd682a74e4size=889856date=2012-12-21T00:00:00
-file,ghost/master/descript.txt738d2362aeecb00ac26a8cbe36c28250size=274date=2012-12-21T00:00:00
+file,ghost/master/descript.txted555d3adf7315315ba5708ecc671642size=398date=2012-12-21T00:00:00
 file,ghost/master/icon.ico9266143a2761a3f70a01997a73adde39size=1406date=2012-12-21T00:00:00
 file,ghost/master/mahjong/ai.azr4b82fc68c184eb282d5619f0458bf54csize=22928date=2012-12-21T00:00:00
 file,ghost/master/mahjong/score.azr53653733c6ca84dabc82bef985d120c8size=15842date=2012-12-21T00:00:00
